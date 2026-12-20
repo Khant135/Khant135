@@ -9,10 +9,15 @@
 <h3 align="center"><code>▶ SELECT STAGE</code></h3>
 
 <p align="center">
-  <a href="https://github.com/Khant135/pos-backend"><img src="assets/stage-pos.svg" width="49%" alt="World 1-1: pos-backend" /></a>
+  <a href="https://minkhant.netlify.app"><img src="assets/stage-portfolio.svg" width="49%" alt="Bonus stage: live portfolio website" /></a>
   <a href="https://github.com/Khant135/nest.js"><img src="assets/stage-nest.svg" width="49%" alt="World 1-2: nest.js" /></a>
   <a href="https://github.com/Khant135/next.js"><img src="assets/stage-next.svg" width="49%" alt="World 1-3: next.js" /></a>
   <a href="https://github.com/Khant135/Restaurant_Management_System"><img src="assets/stage-restaurant.svg" width="49%" alt="World 1-4: Restaurant Management System" /></a>
+</p>
+
+<p align="center">
+  <a href="https://minkhant.netlify.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/min-khant-833318273">LinkedIn</a>
 </p>
 
 <p align="center">
